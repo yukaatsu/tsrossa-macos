@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/yukaatsu/tsrossa/releases"><img src="https://img.shields.io/badge/Release-v1.0.0--BETA-orange.svg" alt="Release"></a>
+  <a href="https://github.com/yukaatsu/tsrossa-macos/releases"><img src="https://img.shields.io/badge/Release-v1.0.0--BETA-orange.svg" alt="Release"></a>
   <a href="#"><img src="https://img.shields.io/badge/Platform-macOS%2012.0%2B%20(Monterey%20--%20Sequoia)-2ea44f.svg" alt="Platform"></a>
   <a href="#"><img src="https://img.shields.io/badge/Arch-Apple%20Silicon%20%7C%20Intel-0052cc.svg" alt="Architecture"></a>
   <a href="#"><img src="https://img.shields.io/badge/Audio-Exclusive%20Hog%20Mode-success.svg" alt="Audio Mode"></a>
@@ -26,8 +26,8 @@
 </p>
 
 > 💡 **Looking for the Android version?**  
-> We keep each platform in its own dedicated branch. Switch to the default [`android` branch](https://github.com/yukaatsu/tsrossa/tree/android) or run:  
-> `git clone -b android --single-branch https://github.com/yukaatsu/tsrossa.git tsrossa-android`
+> We keep each platform in its own dedicated repository. Visit the [`tsrossa` Android repository](https://github.com/yukaatsu/tsrossa) or run:  
+> `git clone https://github.com/yukaatsu/tsrossa.git tsrossa-android`
 
 ---
 
@@ -52,7 +52,7 @@ By default, macOS routes all sound through its system CoreAudio mixer (`AUHAL`).
 
 ### Audiophile Music Library (Cmd + 1)
 <p align="center">
-  <img src="https://raw.githubusercontent.com/yukaatsu/tsrossa/macos/screenshots/macos_01_library.png" alt="tsrossa macOS Music Library" width="100%"/>
+  <img src="https://raw.githubusercontent.com/yukaatsu/tsrossa-macos/macos/screenshots/macos_01_library.png" alt="tsrossa macOS Music Library" width="100%"/>
   <br/>
   <em>Audiophile Library: Clean Liquid Glass widescreen interface with dynamic sidebar, typeahead search, format & sampling rate filter chips (FLAC, WAV, 24-bit Hi-Res, 192kHz, 96kHz), and floating transport bar.</em>
 </p>
@@ -62,24 +62,24 @@ By default, macOS routes all sound through its system CoreAudio mixer (`AUHAL`).
 <table align="center">
   <tr>
     <td align="center" width="50%">
-      <img src="https://raw.githubusercontent.com/yukaatsu/tsrossa/macos/screenshots/macos_02_now_playing.png" alt="Now Playing with Queue" width="100%"/>
+      <img src="https://raw.githubusercontent.com/yukaatsu/tsrossa-macos/macos/screenshots/macos_02_now_playing.png" alt="Now Playing with Queue" width="100%"/>
       <br/><b>Now Playing & Up Next Queue</b><br/>
       <sub>Expandable drawer with high-res album art, hardware volume slider, bit-perfect format badge, and interactive queue</sub>
     </td>
     <td align="center" width="50%">
-      <img src="https://raw.githubusercontent.com/yukaatsu/tsrossa/macos/screenshots/macos_03_lyrics.png" alt="Synchronized Lyrics" width="100%"/>
+      <img src="https://raw.githubusercontent.com/yukaatsu/tsrossa-macos/macos/screenshots/macos_03_lyrics.png" alt="Synchronized Lyrics" width="100%"/>
       <br/><b>Time-Synced Lyrics Engine</b><br/>
       <sub>Real-time synchronized lyrics display with active vocal line glow, blurred surrounding context, and click-to-seek</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="https://raw.githubusercontent.com/yukaatsu/tsrossa/macos/screenshots/macos_04_settings.png" alt="Settings & DAC Configuration" width="100%"/>
+      <img src="https://raw.githubusercontent.com/yukaatsu/tsrossa-macos/macos/screenshots/macos_04_settings.png" alt="Settings & DAC Configuration" width="100%"/>
       <br/><b>Settings & Audio Configuration (Cmd + 3)</b><br/>
       <sub>Bento grid for Exclusive Hog Mode, clock switching, POSIX mlock memory defense, buffer latency, and Liquid Glass theme picker</sub>
     </td>
     <td align="center" width="50%">
-      <img src="https://raw.githubusercontent.com/yukaatsu/tsrossa/macos/screenshots/macos_05_playlists.png" alt="Smart Playlists" width="100%"/>
+      <img src="https://raw.githubusercontent.com/yukaatsu/tsrossa-macos/macos/screenshots/macos_05_playlists.png" alt="Smart Playlists" width="100%"/>
       <br/><b>Playlists & Organization (Cmd + 2)</b><br/>
       <sub>Instant playlist switching, favorite track curation (Liked Songs), and live search filtering</sub>
     </td>
@@ -127,7 +127,7 @@ By default, macOS routes all sound through its system CoreAudio mixer (`AUHAL`).
 ## Quick Start
 
 ### 1. Installation
-1. Download the latest **`tsrossa-v1.0.0-BETA-macos.dmg`** from the [GitHub Releases](https://github.com/yukaatsu/tsrossa/releases).
+1. Download the latest **`tsrossa-v1.0.0-BETA-macos.dmg`** from the [GitHub Releases](https://github.com/yukaatsu/tsrossa-macos/releases).
 2. Open the disk image and drag **tsrossa.app** into your **Applications** folder.
 3. Launch tsrossa from Applications or Spotlight (`Cmd + Space`).
 
@@ -162,7 +162,7 @@ tsrossa for macOS is an independent open-source project. If it enhances your des
 
 [![Donate via BagiBagi](https://img.shields.io/badge/Donate-BagiBagi-FFDD00.svg?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://bagibagi.co/Yukaatsu)
 
-Found an issue or want to report hardware DAC compatibility? Please open an issue on [GitHub Issues](https://github.com/yukaatsu/tsrossa/issues) with your system details!
+Found an issue or want to report hardware DAC compatibility? Please open an issue on [GitHub Issues](https://github.com/yukaatsu/tsrossa-macos/issues) with your system details!
 
 ---
 

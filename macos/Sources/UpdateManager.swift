@@ -102,8 +102,8 @@ public enum VersionComparator {
 public class UpdateManager: NSObject, ObservableObject, URLSessionDownloadDelegate {
     public static let shared = UpdateManager()
 
-    public static let githubOwner = "alens"
-    public static let githubRepo = "tsrossa"
+    public static let githubOwner = "yukaatsu"
+    public static let githubRepo = "tsrossa-macos"
     public static let expectedBundleIdentifier = "com.yuka.tsrossa.macos"
 
     public var repoOwner: String { Self.githubOwner }
